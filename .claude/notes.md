@@ -4,14 +4,14 @@
 - 베이스 설명: 사용법 #base(그림·준비·셀 위치·오버베이스).
 - 패치 소식은 Releases가 비어 있어 "아직 공개된 버전이 없습니다"로 둠.
 - 홍보용 캡처(원본 docs/promo/의 PNG 4개, 가상 데이터)를 site/images/에 넣음. 홈 첫 화면=작업 프로그램, 사용법=편집기·작업 프로그램.
-- style.css를 크게 바꾸면 HTML의 style.css?v=N 숫자를 올린다(지금 9).
-- 작업 과정 모션 그래픽: 실제 캡처 기반 13장면 스토리보드 초안(아티팩트, 사이트 반영 전). 캡처는 원본 promo.py 방식(가상 데이터)으로 단계별 15프레임.
+- style.css를 크게 바꾸면 HTML의 style.css?v=N 숫자를 올린다(지금 10).
+- 작업 과정 페이지 site/workflow.html + workflow.js: 12장면 재생기(실제 캡처 @2x WebP, site/images/workflow/, 약 1.1MB). 캡처는 원본 promo.py 데이터로 단계별 재촬영. 메뉴·홈 흐름에서 링크.
+- workflow.js를 바꾸면 ?v=N을 올린다(지금 4). 좌표는 화면 1360×880 기준 %.
 ## 다음 할 일 (사용자)
 - Settings > Pages > Source를 "GitHub Actions"로, Discussions 켜기
 - 첫 빌드 파일을 Releases에 올리기
 ## 다음 할 일 (Claude)
 - 첫 Release가 올라오면 홈 패치 소식 채우기
-- 스토리보드 확정 후 site/workflow.html 구현(WebP 프레임 + CSS, 동작 줄이기 대응)
 ## 주의할 점
 - 사이트 안 링크는 상대경로로 쓴다. 프로젝트 Pages 주소가 /quick-imposing-pub/ 아래라서 "/..."는 깨진다.
 - 구현 관련 기술 내용은 쓰지 않는다. 배포 파일은 커밋하지 않는다(Releases로).
