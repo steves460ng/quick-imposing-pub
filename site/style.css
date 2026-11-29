@@ -521,6 +521,12 @@ h2.h-gap {
   margin: 2.5rem 0 0;
 }
 
+.after-steps.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+}
+
 /* 내려받기 */
 .download {
   background: var(--invert-bg);
