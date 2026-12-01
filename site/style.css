@@ -619,7 +619,7 @@ h2.h-gap {
   border-top: 1px solid var(--line);
 }
 
-.news li {
+.news > li {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -640,6 +640,17 @@ h2.h-gap {
 
 .news .text-link {
   margin-left: auto;
+}
+
+.news-body {
+  flex-basis: 100%;
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+
+.news-body li + li {
+  margin-top: 0.25rem;
 }
 
 /* 의견 */
