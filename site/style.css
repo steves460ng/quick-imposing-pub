@@ -612,12 +612,34 @@ h2.h-gap {
   margin: 0;
 }
 
-.news-empty {
+.news {
   margin: 0;
-  padding: 1.75rem 0;
+  padding: 0;
+  list-style: none;
   border-top: 1px solid var(--line);
+}
+
+.news li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1.25rem;
+  padding: 1.25rem 0;
   border-bottom: 1px solid var(--line);
+}
+
+.news-ver {
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.news time,
+.news-note {
   color: var(--muted);
+}
+
+.news .text-link {
+  margin-left: auto;
 }
 
 /* 의견 */
