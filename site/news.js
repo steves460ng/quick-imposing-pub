@@ -5,7 +5,7 @@
   "use strict";
 
   var REPO = "steves460ng/quick-imposing-pub";
-  var MAX = 5;
+  var MAX = 3;
   var list = document.getElementById("news-list");
   var fallback = document.getElementById("news-fallback");
   if (!list || !window.fetch) return;
