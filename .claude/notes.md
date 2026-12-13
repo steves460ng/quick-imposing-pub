@@ -11,7 +11,7 @@
 - Settings > Pages > Source를 "GitHub Actions"로, Discussions 켜기
 - Releases 설명 첫 목록에 사용자용 요약을 적기(사이트에 그대로 뜸)
 ## 다음 할 일 (Claude)
-- (없음) 패치 소식은 손댈 필요 없음
+- README 영어판 PR(다국어 #34)은 0.16.0 공개 때 병합. 사이트 한국어 · 영어 전환은 아직 안 함
 ## 주의할 점
 - 사이트 안 링크는 상대경로로 쓴다. 프로젝트 Pages 주소가 /quick-imposing-pub/ 아래라서 "/..."는 깨진다.
 - 구현 관련 기술 내용은 쓰지 않는다. 배포 파일은 커밋하지 않는다(Releases로).
