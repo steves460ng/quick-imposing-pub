@@ -6,12 +6,14 @@
 - 홍보용 캡처(원본 docs/promo/의 PNG 4개, 가상 데이터)를 site/images/에 넣음. 홈 첫 화면=작업 프로그램, 사용법=편집기·작업 프로그램.
 - style.css를 크게 바꾸면 HTML의 style.css?v=N 숫자를 올린다(지금 14).
 - 작업 과정 페이지 site/workflow.html + workflow.js: 12장면 재생기(실제 캡처 @2x WebP, site/images/workflow/, 약 1.1MB). 캡처는 원본 promo.py 데이터로 단계별 재촬영. 메뉴·홈 흐름에서 링크.
-- workflow.js를 바꾸면 ?v=N을 올린다(지금 4). 좌표는 화면 1360×880 기준 %.
+- workflow.js를 바꾸면 ?v=N을 올린다(지금 5). 좌표는 화면 1360×880 기준 %.
+- 영어 페이지 site/en/(index·guide·workflow), 그림 site/images/en/. lang.js: 고른 언어(localStorage qi-lang)나 브라우저 첫 언어로 이동. 한국어 페이지를 고치면 영어 페이지도 고친다. 작업 과정 장면 그림은 한국어 화면 그대로.
+- 패치 소식 영어: 릴리스 설명에서 제목에 "English"가 든 절의 첫 목록(news.js ?v=3).
 ## 다음 할 일 (사용자)
 - Settings > Pages > Source를 "GitHub Actions"로, Discussions 켜기
 - Releases 설명 첫 목록에 사용자용 요약을 적기(사이트에 그대로 뜸)
 ## 다음 할 일 (Claude)
-- (없음) 패치 소식은 손댈 필요 없음
+- (없음)
 ## 주의할 점
 - 사이트 안 링크는 상대경로로 쓴다. 프로젝트 Pages 주소가 /quick-imposing-pub/ 아래라서 "/..."는 깨진다.
 - 구현 관련 기술 내용은 쓰지 않는다. 배포 파일은 커밋하지 않는다(Releases로).

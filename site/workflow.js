@@ -3,11 +3,18 @@
 (function () {
   "use strict";
 
-  var LANES = {
+  // 페이지 언어(<html lang>)에 따른 글자. 영어 페이지는 site/en/workflow.html.
+  var EN = document.documentElement.lang === "en";
+  var LANES = EN ? {
+    prep: "Files",
+    editor: "Once · Template editor",
+    work: "Every job · Work program"
+  } : {
     prep: "파일 준비",
     editor: "처음 한 번 · 템플릿 편집기",
     work: "매 작업 · 작업 프로그램"
   };
+  var PLAY = EN ? ["Play", "Pause"] : ["재생", "일시정지"];
 
   // [시각(ms), 동작, 값...]
   var SCENES = [
@@ -248,7 +255,7 @@
   function setPlaying(on) {
     playing = on;
     root.classList.toggle("playing", on);
-    playBtn.setAttribute("aria-label", on ? "일시정지" : "재생");
+    playBtn.setAttribute("aria-label", on ? PLAY[1] : PLAY[0]);
     if (on) {
       play(current);
     } else {

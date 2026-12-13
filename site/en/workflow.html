@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works · quick-imposing</title>
+  <meta name="description" content="How quick-imposing works: from a base PDF to a template, then card PDFs to a saved sheet PDF, on the real screens">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../style.css?v=14">
+  <link rel="alternate" hreflang="ko" href="../workflow.html">
+  <link rel="alternate" hreflang="en" href="workflow.html">
+  <script src="../lang.js?v=1"></script>
+  <script src="../workflow.js?v=5" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main menu">
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke-width="1.6" aria-hidden="true"><rect x="5" y="5" width="16" height="16"/><path d="M5 1v3M21 1v3M5 22v3M21 22v3M1 5h3M1 21h3M22 5h3M22 21h3"/><rect class="fill" x="8" y="8" width="4" height="4"/><rect class="fill" x="14" y="8" width="4" height="4"/><rect class="fill" x="8" y="14" width="4" height="4"/><rect class="fill" x="14" y="14" width="4" height="4"/></svg>
+        quick-imposing
+      </a>
+      <div class="menu">
+        <a href="workflow.html" aria-current="page">How it works</a>
+        <a href="guide.html">Guide</a>
+        <a href="index.html#news">Release notes</a>
+        <a href="index.html#feedback">Feedback</a>
+        <a href="../workflow.html" data-lang="ko" lang="ko" hreflang="ko">한국어</a>
+        <a class="menu-cta" href="https://github.com/steves460ng/quick-imposing-pub/releases/latest">Download</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap wf">
+    <p class="eyebrow">How it works</p>
+    <h1>From card PDFs to a sheet PDF</h1>
+    <p class="wf-lead">Follow a job from start to finish on the real program screens. The sheet is set up once in the template editor; day to day you only put cards in and save in the work program. The screens shown are from the Korean version; the English version has the same layout.</p>
+
+    <figure class="wf-player" id="wf">
+      <div class="wf-stage" id="wf-stage" role="img" aria-label="Base PDF: one PDF at the size of the sheet, with the card area empty">
+        <div class="wf-cam" id="wf-cam">
+          <div class="wf-layer wf-app" id="wf-app">
+            <img data-frame="editor-1" src="../images/workflow/editor-1.webp?v=2" width="2720" height="1760" alt="">
+            <img data-frame="editor-2" src="../images/workflow/editor-2.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="editor-3" src="../images/workflow/editor-3.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="editor-4" src="../images/workflow/editor-4.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="editor-5" src="../images/workflow/editor-5.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="editor-6" src="../images/workflow/editor-6.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="work-1" src="../images/workflow/work-1.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="work-2" src="../images/workflow/work-2.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="work-3" src="../images/workflow/work-3.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="work-4" src="../images/workflow/work-4.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="work-5" src="../images/workflow/work-5.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img data-frame="work-6" src="../images/workflow/work-6.webp" width="2720" height="1760" alt="" loading="lazy">
+            <img class="wf-dialog" id="wf-dialog" src="../images/workflow/work-saved.webp" width="800" height="242" alt="" loading="lazy">
+          </div>
+
+          <div class="wf-layer wf-paper" data-paper="base">
+            <img class="wf-sheet" src="../images/workflow/base.webp" width="900" height="1350" alt="">
+            <span class="wf-area"><span>Card area<br>(empty)</span></span>
+            <span class="wf-tag t-crop">Trim lines</span>
+            <span class="wf-tag t-reg">Registration</span>
+            <span class="wf-tag t-bar">Color bar</span>
+          </div>
+
+          <div class="wf-layer wf-paper" data-paper="cards">
+            <ol class="wf-cards">
+              <li><img src="../images/workflow/card-1.webp" width="544" height="308" alt="" loading="lazy"><span>명함-1-김하늘.pdf</span></li>
+              <li><img src="../images/workflow/card-2.webp" width="544" height="308" alt="" loading="lazy"><span>명함-2-이바다.pdf</span></li>
+              <li><img src="../images/workflow/card-3.webp" width="544" height="308" alt="" loading="lazy"><span>명함-3-정새봄.pdf</span></li>
+              <li><img src="../images/workflow/card-4.webp" width="544" height="308" alt="" loading="lazy"><span>명함-4-한가람.pdf</span></li>
+              <li><img src="../images/workflow/card-5.webp" width="544" height="308" alt="" loading="lazy"><span>명함-5-윤솔.pdf</span></li>
+              <li><img src="../images/workflow/card-6.webp" width="544" height="308" alt="" loading="lazy"><span>명함-6-최온유.pdf</span></li>
+            </ol>
+          </div>
+
+          <div class="wf-layer wf-paper" data-paper="result">
+            <img class="wf-sheet" src="../images/workflow/result.webp" width="1200" height="1800" alt="" loading="lazy">
+            <span class="wf-tag t-text">Your text</span>
+            <span class="wf-tag t-over">Trim lines of the base</span>
+          </div>
+
+          <div class="wf-chips" id="wf-chips" aria-hidden="true"></div>
+          <span class="wf-cursor" id="wf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 2l15 11-6.6 1.3L16 21.5l-3 1.4-3.6-7.2L4 20z" fill="#fff" stroke="#16181d" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+        </div>
+      </div>
+
+      <figcaption class="wf-caption">
+        <div class="wf-controls">
+          <button type="button" class="wf-btn" id="wf-prev" aria-label="Previous scene"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12.5 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" class="wf-btn wf-play" id="wf-play" aria-label="Play"><svg class="i-play" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M6 3.5v13l10.5-6.5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M5 3.5h3.5v13H5zM11.5 3.5H15v13h-3.5z" fill="currentColor"/></svg></button>
+          <button type="button" class="wf-btn" id="wf-next" aria-label="Next scene"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <span class="wf-count mono" id="wf-count">1 / 12</span>
+          <span class="wf-progress" aria-hidden="true"><i id="wf-bar"></i></span>
+        </div>
+        <span class="wf-lane" id="wf-lane" data-lane="prep">Files</span>
+        <p class="wf-title" id="wf-title">Base PDF</p>
+        <p class="wf-desc" id="wf-desc">Prepare one PDF at the size of the sheet, with the card area empty. Keep only the marks that are always the same, such as trim lines, registration marks and color bars.</p>
+      </figcaption>
+    </figure>
+
+    <h2 class="wf-h2">Scenes</h2>
+    <ol class="wf-steps" id="wf-steps">
+      <li data-lane="prep"><button type="button"><span class="n">1</span><strong>Base PDF</strong><span>Prepare one PDF at the size of the sheet, with the card area empty. Keep only the marks that are always the same, such as trim lines, registration marks and color bars.</span></button></li>
+      <li data-lane="editor"><button type="button"><span class="n">2</span><strong>New template</strong><span>In the template editor, click <b>New template</b> and enter a name. A sheet is set up only once, when a new layout comes up.</span></button></li>
+      <li data-lane="editor"><button type="button"><span class="n">3</span><strong>Choose the base</strong><span>Choose the prepared base with <b>Choose base PDF</b>, and the sheet appears in the preview on the right.</span></button></li>
+      <li data-lane="editor"><button type="button"><span class="n">4</span><strong>Cell grid</strong><span>Enter the cell size, origin, number of cells and pitch. Positions are measured from the top left corner of the base.</span></button></li>
+      <li data-lane="editor"><button type="button"><span class="n">5</span><strong>Text fields</strong><span>Make places for text that changes from job to job, such as product, team and date.</span></button></li>
+      <li data-lane="editor"><button type="button"><span class="n">6</span><strong>Save the template</strong><span>Once saved, it is in the list on the left and can be chosen in the work program right away.</span></button></li>
+      <li data-lane="prep"><button type="button"><span class="n">7</span><strong>Card PDFs</strong><span>Prepare the card PDFs for the sheet. Added together, they fill the cells in file name order.</span></button></li>
+      <li data-lane="work"><button type="button"><span class="n">8</span><strong>Choose the template</strong><span>Choose the template in the work program, and the sheet and its notes appear.</span></button></li>
+      <li data-lane="work"><button type="button"><span class="n">9</span><strong>Type the text</strong><span>Type the text to print on the sheet. It shows on the sheet as you type; empty fields are left out.</span></button></li>
+      <li data-lane="work"><button type="button"><span class="n">10</span><strong>Add the cards</strong><span>Click a cell and choose card PDFs, or drag them in. Several files fill the cells in turn from that cell.</span></button></li>
+      <li data-lane="work"><button type="button"><span class="n">11</span><strong>Save the PDF</strong><span>Click <b>Save PDF</b> to save the sheet PDF with a project, a preview and a report in the same folder.</span></button></li>
+      <li data-lane="prep"><button type="button"><span class="n">12</span><strong>Sheet PDF</strong><span>The finished sheet is the same size as the base, with the trim lines and marks of the base and the text you typed.</span></button></li>
+    </ol>
+    <p class="wf-note">The companies, people and contact details on the screens are all made up.</p>
+    <p class="after-steps"><a class="text-link" href="guide.html">Read the guide →</a></p>
+  </main>
+
+  <footer class="site-footer bordered">
+    <div class="wrap">
+      <span>quick-imposing</span>
+      <a href="https://github.com/steves460ng/quick-imposing-pub">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
