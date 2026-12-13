@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guide · quick-imposing</title>
+  <meta name="description" content="quick-imposing guide: making templates, adding cards, saving, print color notes">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../style.css?v=14">
+  <link rel="alternate" hreflang="ko" href="../guide.html">
+  <link rel="alternate" hreflang="en" href="guide.html">
+  <script src="../lang.js?v=1"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main menu">
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke-width="1.6" aria-hidden="true"><rect x="5" y="5" width="16" height="16"/><path d="M5 1v3M21 1v3M5 22v3M21 22v3M1 5h3M1 21h3M22 5h3M22 21h3"/><rect class="fill" x="8" y="8" width="4" height="4"/><rect class="fill" x="14" y="8" width="4" height="4"/><rect class="fill" x="8" y="14" width="4" height="4"/><rect class="fill" x="14" y="14" width="4" height="4"/></svg>
+        quick-imposing
+      </a>
+      <div class="menu">
+        <a href="workflow.html">How it works</a>
+        <a href="guide.html" aria-current="page">Guide</a>
+        <a href="index.html#news">Release notes</a>
+        <a href="index.html#feedback">Feedback</a>
+        <a href="../guide.html" data-lang="ko" lang="ko" hreflang="ko">한국어</a>
+        <a class="menu-cta" href="https://github.com/steves460ng/quick-imposing-pub/releases/latest">Download</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap guide">
+    <p class="eyebrow">Guide</p>
+    <h1>A guide for first-time users</h1>
+
+    <div class="guide-layout">
+      <nav class="toc" aria-label="Contents of this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#start">Getting started</a></li>
+          <li><a href="#base">What is a base</a></li>
+          <li><a href="#template">1. Making a template</a></li>
+          <li><a href="#work">2. Doing a job</a></li>
+          <li><a href="#save">Saving and overwriting</a></li>
+          <li><a href="#color">Print color notes</a></li>
+          <li><a href="#update">Updating</a></li>
+        </ol>
+      </nav>
+
+      <div class="doc">
+        <section id="start">
+          <h2>Getting started</h2>
+          <p>It runs on Windows 10 or 11 (64-bit), with nothing else to install. Unzip the downloaded file and put the <code>QuickImposing</code> folder it contains where you like, as a whole. Do not move files out of the folder.</p>
+          <p>There are two programs. Set up the sheet once in the editor; day to day you only use the work program.</p>
+          <div class="programs">
+            <div>
+              <code>QuickImposingEditor.exe</code>
+              <strong>Template editor</strong>
+              <span>Makes templates: the base, the cell grid, text fields and notes. Once, when a new layout comes up.</span>
+            </div>
+            <div>
+              <code>QuickImposing.exe</code>
+              <strong>Work program</strong>
+              <span>Choose a template, put cards in the cells and save the PDF. Every job.</span>
+            </div>
+          </div>
+          <p>The screens are in English or Korean. They start in the Windows display language; change it under <strong>Tools → Language</strong> in the work program. The change applies from the next start.</p>
+        </section>
+
+        <section id="base">
+          <h2>What is a base</h2>
+          <p>The <strong>base</strong> is the PDF that forms the <strong>background of the sheet</strong> the cards go on. Think of it as the sheet you always start from when imposing, saved as a one-page PDF. It has marks such as trim lines, registration marks and color bars, and the places for the cards are empty.</p>
+          <p>Quick Imposing puts the cards into fixed cells on this base to make the sheet PDF. The result is <strong>the same size as the base</strong>. Trim lines and marks are not drawn by the program; <strong>the ones in the base are used as they are</strong>.</p>
+          <div class="note-box">
+            <p><strong>Make the base the size of the printed sheet</strong></p>
+            <p>The page size of the base PDF must be the size of the sheet (paper) you print on. The program does not scale the base or the cards, so the sheet PDF comes out the size of the base.</p>
+          </div>
+
+          <figure class="base-fig">
+            <div class="base-sheet" role="img" aria-label="An example base. Trim lines, registration marks and a color bar are around the edges of the sheet; the place for the cards in the middle is empty.">
+              <span class="bm crop tl"></span><span class="bm crop tr"></span><span class="bm crop bl"></span><span class="bm crop br"></span>
+              <span class="bm reg" style="left: 50%; top: 3.2%"></span>
+              <span class="bm reg" style="left: 50%; bottom: 3.2%; top: auto"></span>
+              <span class="bm colorbar"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="bm area">
+                <span class="area-grid">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </span>
+                <span class="area-note">Card area<br>(empty)</span>
+              </span>
+              <span class="num n1">1</span><span class="num n2">2</span><span class="num n3">3</span><span class="num n4">4</span>
+            </div>
+            <figcaption>
+              <p class="base-fig-title">What a base has (example)</p>
+              <ol class="base-legend">
+                <li><strong>Trim lines · cutter marks</strong> Lines and marks that show where to cut</li>
+                <li><strong>Registration marks</strong> Marks for lining up the color plates when printing</li>
+                <li><strong>Color bar</strong> A strip of colors to check the printed color</li>
+                <li><strong>Card area</strong> Left empty. The cards go here, following the cell grid. The dotted cells are only for this picture and need not be in a real base</li>
+              </ol>
+            </figcaption>
+          </figure>
+
+          <h3>Preparing a base</h3>
+          <p>Start from the sheet file you use now (QuarkXPress, Illustrator…).</p>
+          <ol>
+            <li><strong>Delete the cards and the text that changes from job to job.</strong> Leave out card designs and anything that differs per job, such as date, product name or team, and keep only the marks and labels that are always the same. For changing text, make a place with a <a href="#template">text field</a> in the template and type it for each job.</li>
+            <li><strong>Save a one-page PDF at the size of the sheet.</strong> The PDF page size must be the size of the printed sheet. It is safe to check the page size in the PDF document properties after saving.</li>
+            <li><strong>Save in CMYK.</strong> Like the cards, it must be a CMYK print PDF.</li>
+            <li><strong>Do not set a page rotation.</strong> A PDF with a page rotation cannot be chosen as a base. Save it in the direction of the sheet.</li>
+            <li><strong>Leave the card area empty.</strong> No white boxes or background color either. The base is drawn over the cards (see <a href="#overbase">Base on top</a> below), so anything in the card area would cover the cards or print over them.</li>
+          </ol>
+          <p>The front and the back have marks in different places, so prepare <strong>a base for each</strong> and make a template for each. It is handy to duplicate the front template and change only the base for the back.</p>
+
+          <h3>The base and cell positions</h3>
+          <p>Cell grid positions (mm) are measured from <strong>the top left corner of the base, (0, 0)</strong>. X grows to the right and Y grows downward. Put the cells inside the card area so they do not run over the marks of the sheet. The program does not check whether a cell runs over a mark, so check it in the editor preview. A yellow notice appears when cells overlap or go past the sheet.</p>
+
+          <h3 id="overbase">Base on top</h3>
+          <p>The sheet PDF is the cards, the base and the text laid over one another. <strong>Base on top</strong> decides whether the base goes <strong>over</strong> the cards, and it is on by default. When on, the order is the same as when imposing in QuarkXPress.</p>
+          <div class="stack-compare">
+            <div class="stack-col">
+              <p class="stack-title">On (default)</p>
+              <ol class="stack" aria-label="With Base on top, from the top: text fields, base, cards">
+                <li class="s-text">Text fields</li>
+                <li class="s-base">Base</li>
+                <li class="s-card">Cards</li>
+              </ol>
+              <p>Cutter marks, trim lines and white strips between columns that run over the card edges show above the cards. White areas of the base cover the cards.</p>
+            </div>
+            <div class="stack-col">
+              <p class="stack-title">Off</p>
+              <ol class="stack" aria-label="Without Base on top, from the top: text fields, cards, base">
+                <li class="s-text">Text fields</li>
+                <li class="s-card">Cards</li>
+                <li class="s-base">Base</li>
+              </ol>
+              <p>The cards cover the base. Marks that run over the cards are hidden by them.</p>
+            </div>
+          </div>
+          <p>The text on the sheet (text fields) is printed on top either way.</p>
+
+          <h3>Good to know</h3>
+          <ul>
+            <li>When you choose a base, a <strong>copy</strong> is stored in the template. You may move or delete the original and still use the template. If you change the original base, choose it again with <strong>Choose base PDF</strong> in the editor to update the template.</li>
+            <li>The content of the base (colors, marks, text) goes into the result PDF untouched.</li>
+            <li>If several PCs share templates, keep them all on the same version. Base on top exists from 0.13.0; in older versions the cards cover the base even with the same template.</li>
+          </ul>
+        </section>
+
+        <section id="template">
+          <h2>1. Making a template</h2>
+          <p>This is done in the template editor. The examples in the table below are the values of the "card-front" template on the screen.</p>
+          <figure class="shot">
+            <img src="../images/en/promo-editor.png" srcset="../images/en/promo-editor.png 1x, ../images/en/promo-editor@2x.png 2x" width="1360" height="880" alt="The template editor with the cell size, grid and text fields of a business card template set, and one cell chosen in the preview" loading="lazy">
+            <figcaption>The template editor. The template list on the left, the sheet settings in the middle, the preview on the right.</figcaption>
+          </figure>
+          <ol>
+            <li>Enter a <strong>Name</strong>, for example <code>card-front</code>. It cannot be changed after saving.</li>
+            <li>Click <strong>Choose base PDF</strong> and choose the base you prepared. Please read <a href="#base">What is a base</a> first.
+              <ul>
+                <li>Leave <strong>Base on top</strong> on (the default). It draws the base over the cards so the marks show. See <a href="#overbase">Base on top</a> for the difference.</li>
+              </ul>
+            </li>
+            <li>Write anything the operator should know (paper, cutting direction, cautions) in <strong>Notes</strong>. Notes show in the work program and do not go into the PDF.</li>
+            <li>Enter the <strong>Cell grid</strong>. Units are mm, and the top left of the base (sheet) is (0, 0).</li>
+          </ol>
+          <div class="table-box">
+            <table>
+              <thead>
+                <tr><th scope="col">Field</th><th scope="col">Meaning</th><th scope="col">Example</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Cell size</th><td>The size one card takes on the sheet</td><td>90 × 50</td></tr>
+                <tr><th scope="row">Origin</th><td>Top left corner of the first (top left) cell</td><td>X 13, Y 18</td></tr>
+                <tr><th scope="row">Cells</th><td>Number of cells across and down</td><td>3 × 8</td></tr>
+                <tr><th scope="row">Pitch</th><td>Distance from the start of one cell to the start of the next: cell size + gap</td><td>92 × 52 (2 mm gap)</td></tr>
+                <tr><th scope="row">Card rotation</th><td>The angle the cards are turned. The triangle in the preview points to the top of the card</td><td>0° (as is)</td></tr>
+                <tr><th scope="row">Fill order</th><td>The direction each row is filled when many files are added at once</td><td>Forward</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ol start="5">
+            <li>If the sheet needs text (product name, date…), click <strong>Add field</strong> to make a place for it. The name becomes the label of the input box in the work program. The text color is 100% K.</li>
+            <li>Check the positions in the preview on the right. Clicking a cell shows its position and size, to compare with the job specification. If just one cell is out of place, click it and enter the distance (mm) in <strong>Cell offset</strong> X and Y.</li>
+            <li>Click <strong>Save template</strong>.</li>
+          </ol>
+          <p>For the back, <strong>Duplicate</strong> the front template, change the base to the back base and save.</p>
+        </section>
+
+        <section id="work">
+          <h2>2. Doing a job</h2>
+          <p>This is done in the work program.</p>
+          <figure class="shot">
+            <img src="../images/en/promo-work.png" srcset="../images/en/promo-work.png 1x, ../images/en/promo-work@2x.png 2x" width="1360" height="880" alt="The Quick Imposing work program with a business card template chosen and 22 of its 24 cells filled with business cards" loading="lazy">
+            <figcaption>The work program. Fill in the left side from top to bottom (template, text, cards, save) and check the sheet on the right.</figcaption>
+          </figure>
+          <ol>
+            <li>Choose a <strong>Template</strong>. The sheet and its empty cells (light blue lines) appear. With many templates, find a customer or product name with <strong>Search notes</strong> (Ctrl+F).</li>
+            <li>Type the <strong>Text</strong>. Empty fields are left out of the PDF.</li>
+            <li>Add the <strong>Cards</strong> (card PDFs).
+              <ul>
+                <li>Click a cell and click <strong>Load cards</strong>. Double-clicking the cell does the same.</li>
+                <li>You can also drag PDFs from Explorer onto a cell.</li>
+                <li>When you choose several files, they fill the cells in file name order (1, 2, … 10, 11) from the selected cell.</li>
+                <li>Drop a folder on the preview to continue filling with the PDFs in it, in name order.</li>
+              </ul>
+            </li>
+            <li>Click <strong>Save PDF</strong> and choose where and under what name to save.</li>
+          </ol>
+          <p>Card PDFs must have one page. Parts larger than the cell are hidden; smaller cards leave the rest of the cell empty.</p>
+        </section>
+
+        <section id="save">
+          <h2>Saving and overwriting</h2>
+          <p>Saving makes four files in the same folder.</p>
+          <div class="table-box">
+            <table>
+              <thead>
+                <tr><th scope="col">File</th><th scope="col">Content</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row"><code>name.pdf</code></th><td>The print sheet PDF</td></tr>
+                <tr><th scope="row"><code>name.qiproj.json</code></th><td>The project, to open later and add or replace cards</td></tr>
+                <tr><th scope="row"><code>name.png</code></th><td>A preview image</td></tr>
+                <tr><th scope="row"><code>name.report.json</code></th><td>The report. Please send it with any problem report</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>If files with the same name exist, you are asked whether to save as <code>name-2</code> or to overwrite. Keep card PDFs and the save location on the same drive.</p>
+        </section>
+
+        <section id="color">
+          <h2>Print color notes</h2>
+          <div class="callout">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M11 2 1.5 19h19z"/><path d="M11 8v5M11 16v.5"/></svg>
+            <div>
+              <p><strong>For CMYK printing only.</strong> The colors of your PDFs are carried over unchanged.</p>
+              <ul>
+                <li>Use print PDFs made in CMYK for cards and bases. Mixed-in RGB can change the printed colors.</li>
+                <li>Gray and black text is best made in K only.</li>
+                <li>Hidden layers in a card are printed too.</li>
+                <li>The preview on screen is for checking positions. Print a test to check the color the first time you use a new kind of card.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="update">
+          <h2>Updating to a new version</h2>
+          <ol>
+            <li>Close both programs.</li>
+            <li>Delete the old <code>QuickImposing</code> folder, or rename it.</li>
+            <li>Put the new <code>QuickImposing</code> folder in the same place.</li>
+          </ol>
+          <p>Your templates and the projects and PDFs you saved are outside the program folder and stay as they are. The version in use is shown under <strong>Tools → About</strong> in the work program. If several PCs share templates, keep them all on the same version. A new folder starts in the Windows language again; choose the language again if needed.</p>
+          <p>If you cannot find an answer, ask in <a href="https://github.com/steves460ng/quick-imposing-pub/discussions">Discussions</a>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer bordered">
+    <div class="wrap">
+      <span>quick-imposing</span>
+      <a href="https://github.com/steves460ng/quick-imposing-pub">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

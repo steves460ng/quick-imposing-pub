@@ -1,6 +1,7 @@
 // 패치 소식: GitHub Releases를 읽어 홈 #news 목록을 채운다.
 // Releases 설명에서 첫 번째 목록(맨 윗단계 "- " 항목)만 요약으로 보여 준다.
 // 불러오지 못하면 HTML에 있는 안내 문구(Releases 링크)가 그대로 남는다.
+// 영어 페이지(<html lang="en">)는 제목에 "English"가 든 절의 첫 번째 목록을 쓴다. 그런 절이 없으면 한국어 목록을 쓴다.
 (function () {
   "use strict";
 
@@ -8,6 +9,9 @@
   var MAX = 3;
   var list = document.getElementById("news-list");
   var fallback = document.getElementById("news-fallback");
+  var EN = document.documentElement.lang === "en";
+  var TEXT = EN ? { latest: "Latest", link: "Release notes →", locale: "en-US" }
+    : { latest: "최신판", link: "릴리스 보기 →", locale: "ko-KR" };
   if (!list || !window.fetch) return;
 
   function el(tag, cls, text) {
@@ -30,6 +34,14 @@
   // 첫 번째 목록의 맨 윗단계 항목. 목록이 없으면 제목이 아닌 첫 줄.
   function summary(body) {
     var lines = (body || "").replace(/\r/g, "").split("\n");
+    if (EN) {
+      for (var j = 0; j < lines.length; j++) {
+        if (/^#+.*english/i.test(lines[j])) {
+          lines = lines.slice(j + 1);
+          break;
+        }
+      }
+    }
     var items = [];
     var first = "";
     for (var i = 0; i < lines.length; i++) {
@@ -50,7 +62,7 @@
     var d = new Date(iso);
     return {
       iso: d.toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" }),
-      text: d.toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul" })
+      text: d.toLocaleDateString(TEXT.locale, { timeZone: "Asia/Seoul" })
     };
   }
 
@@ -74,8 +86,8 @@
           t.dateTime = d.iso;
           li.appendChild(t);
         }
-        if (i === 0) li.appendChild(el("span", "news-note", "최신판"));
-        var a = el("a", "text-link", "릴리스 보기 →");
+        if (i === 0) li.appendChild(el("span", "news-note", TEXT.latest));
+        var a = el("a", "text-link", TEXT.link);
         a.href = r.html_url;
         li.appendChild(a);
 
